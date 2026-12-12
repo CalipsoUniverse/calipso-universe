@@ -27,7 +27,7 @@ All components operate under a single canonical framework.
 ### The Numbers
 
 - **6 chronicles** completed
-- **770,000 words** across **2,744 pages**
+- **770,000 words** across **2,748 pages**
 - **7 gods**, **5 Realms**, **26 runes**, **12 ages**
 - **30+ named characters**, **12+ cities**, **14 entity types**
 
@@ -42,8 +42,8 @@ Calipso Universe is written as a six-book epic fantasy series. All six chronicle
 | I | The Silent Goddess | 246 |
 | II | The Age of Ascension | 356 |
 | III | The Rise of the Ascended | 408 |
-| IV | The Shattering of the Veil | 514 |
-| V | The Final Balance | 646 |
+| IV | The Shattering of the Veil | 516 |
+| V | The Final Balance | 648 |
 | VI | Ascension of the Last Core | 574 |
 
 **Book I, The Silent Goddess** establishes:
